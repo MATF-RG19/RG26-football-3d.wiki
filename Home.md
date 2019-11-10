@@ -1,1 +1,3 @@
-Welcome to the RG26-football-3d wiki!
+**Izveštaji o projektu Football 3D:** <br>
+:radio_button:  _Delovi kodova su uzeti sa casova_
+
